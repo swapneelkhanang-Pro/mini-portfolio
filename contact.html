@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Swapneel Khanang</title>
+    <!-- Shared styles for consistent look and responsive layout -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header duplicated for navigation consistency across pages -->
+    <header>
+      <div class="container">
+        <div class="brand">
+          <h1 class="brand__name">Swapneel Khanang</h1>
+          <p class="brand__role">Business Development &amp; Proposals Leader</p>
+        </div>
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-controls="primary-nav" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <nav id="primary-nav" aria-label="Primary Navigation">
+          <a href="index.html#home">Home</a>
+          <a href="index.html#projects">Projects</a>
+          <a href="contact.html" aria-current="page">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Contact form section with simple explanatory text -->
+    <main class="contact-main">
+      <section class="contact-card" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact Me</h2>
+        <p class="contact-intro">
+          I’d love to hear from you. Fill out the form below and I’ll get back to you as soon as possible.
+        </p>
+        <form id="contact-form" novalidate>
+          <!-- Each field wrapped in .form-group for styling and accessibility -->
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required placeholder="Your full name" />
+            <p class="error-text" id="name-error" aria-live="polite"></p>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required placeholder="you@example.com" />
+            <p class="error-text" id="email-error" aria-live="polite"></p>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required placeholder="How can I help?"></textarea>
+            <p class="error-text" id="message-error" aria-live="polite"></p>
+          </div>
+          <button class="cta" type="submit">Submit</button>
+          <p class="success-text" id="form-success" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <!-- Footer reused for branding consistency -->
+    <footer>
+      &copy; <span id="year"></span> Swapneel Khanang
+    </footer>
+
+    <!-- Shared script handles navigation toggle and form validation -->
+    <script src="script.js"></script>
+  </body>
+</html>
+
+

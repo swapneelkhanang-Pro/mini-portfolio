@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Swapneel Khanang | Home</title>
+    <!-- Link to external stylesheet for layout and navigation styles -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header with brand and responsive navigation -->
+    <!-- Header with brand and responsive navigation -->
+    <header>
+      <div class="container">
+        <div class="brand">
+          <h1 class="brand__name">Swapneel Khanang</h1>
+          <p class="brand__role">Business Development &amp; Proposals Leader</p>
+        </div>
+        <!-- Hamburger button appears on small screens to toggle the menu -->
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-controls="primary-nav" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <!-- Primary navigation: inline on desktop, stacked on mobile -->
+        <nav id="primary-nav" aria-label="Primary Navigation">
+          <a href="#home">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main hero section with left sidebar (photo + technical skills) -->
+    <main id="home">
+      <div class="home-layout">
+        <!-- Left column: Photo + Technical Skills (smaller width on desktop) -->
+        <aside class="home-aside">
+          <!-- Professional Photo (rounded rectangle, responsive) -->
+          <img src="images/profile.jpg" alt="Professional Photo" class="profile-photo" />
+
+          <!-- Technical Skills card -->
+          <section class="skills-card" aria-labelledby="skills-title">
+            <h3 id="skills-title">Technical Skills</h3>
+            <ul class="skills-list">
+              <li>Aspen CAPEX</li>
+              <li>MS Project</li>
+              <li>Primavera P6</li>
+              <li>SAP</li>
+              <li>Salesforce</li>
+              <li>Power BI</li>
+              <li>Excel Automation</li>
+              <li>Python</li>
+              <li>SQL</li>
+              <li>AI Proposal Tools</li>
+              <li>PowerPoint Automation</li>
+              <li>ISO / IEC / NFPA / UL Standards</li>
+            </ul>
+          </section>
+        </aside>
+
+        <!-- Right column: Professional Summary + Core Competencies -->
+        <section class="hero" aria-labelledby="summary-title">
+          <!-- Professional Summary -->
+          <h2 id="summary-title" class="hero__title">Professional Summary</h2>
+          <p class="hero__subtitle" style="text-align:left">
+            Dynamic and results-driven Business Development and Proposal Leader with over 24 years of experience in the oil, gas, petrochemical, refining, chemical, and green hydrogen sectors. Expertise in identifying and proposing innovative engineering and project management solutions that drive client success while fostering trusting relationships through exceptional project delivery. Proven track record in leading global proposal operations, cost estimation, and pursuit management for EPC, LSTK, EPCM, PMC, and BOO bids exceeding USD 5 billion, ensuring seamless alignment with technical, commercial, and lifecycle requirements. Strong commitment to building high-performance teams and achieving process excellence across diverse regions, including India, MENA, Europe, and APAC, highlights dedication to fostering organizational growth and innovation while leveraging extensive experience with OEMs, EPCs, consultancies, and owner-operators for global connectivity.
+          </p>
+
+          <!-- Core Competencies -->
+          <h3 style="margin:1rem 0 0.5rem">Core Competencies</h3>
+          <ul class="bullet-list">
+            <li>Global Business Development &amp; Proposal Leadership across Oil &amp; Gas, Refining, Petrochemical, Green Hydrogen, and Fertilizer industries — leading pursuits for EPC, EPCM, PMC, and BOO/BOOT models.</li>
+            <li>Proposal &amp; Bid Management Excellence – Full lifecycle handling of RFI/RFQ/RFP processes including technical interpretation, commercial strategy, pricing, and submission for process, and green energy systems.</li>
+            <li>Cost Estimation, Capex Benchmarking &amp; Risk Analysis – Expert in bottom-up costing, value engineering, and commercial sensitivity analysis for ETO (Engineer-to-Order) systems and turnkey EPC packages and Vendor Management including subcontract management.</li>
+            <li>Business Development Strategy &amp; Key Account Growth – Proven experience in customer engagement, funnel development, and opportunity qualification with global OEMs, EPCs, Consultants, and Owner/Operator organizations.</li>
+            <li>Proposal Automation &amp; Digital Enablement – Skilled in AI-based proposal analytics, Salesforce / Act CRM, and proposal automation tools to improve win rates, accuracy, and turnaround time.</li>
+            <li>Cross-Functional &amp; Multicultural Leadership – Hands-on management of global proposal teams across India, MENA, Europe, and APAC, aligning Sales, Engineering, Procurement, and Project Controls.</li>
+            <li>Lifecycle Services &amp; Long-Term Contracts – Experience in O&amp;M, AMC, revamp, and lifecycle service proposals for Process Plants, ensuring continuous value delivery.</li>
+            <li>Commercial &amp; Contract Management – Expertise in contract negotiation, risk calibration, and pricing models, ensuring margin-positive bids and compliance with corporate governance frameworks.</li>
+            <li>Strategic Partnerships &amp; Alliances – Established relationships with technology licensors, OEMs, system integrators, and consultants, driving joint bidding and global solution collaboration.</li>
+            <li>Performance Tracking &amp; Proposal KPIs – Strong focus on proposal win-rate improvement, estimate accuracy vs actual cost, turnaround optimization, and customer satisfaction metrics.</li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <!-- Simple footer with current year -->
+    <footer>
+      &copy; <span id="year"></span> Swapneel Khanang
+    </footer>
+
+    <!-- Shared scripts for navigation and utilities -->
+    <script src="script.js"></script>
+  </body>
+</html>

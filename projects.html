@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects | Win-Loss Analysis</title>
+    <!-- Shared styles for consistent look and responsiveness -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header with brand and shared responsive navigation -->
+    <header>
+      <div class="container">
+        <div class="brand">
+          <h1 class="brand__name">Swapneel Khanang</h1>
+          <p class="brand__role">Business Development &amp; Proposals Leader</p>
+        </div>
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-controls="primary-nav" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <nav id="primary-nav" aria-label="Primary Navigation">
+          <a href="index.html#home">Home</a>
+          <a href="projects.html" aria-current="page">Projects</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Projects page main content: Win-Loss Analysis only -->
+    <main class="projects-main">
+      <section class="analysis-card" aria-labelledby="analysis-title">
+        <h2 id="analysis-title">Win-Loss Analysis</h2>
+        <p class="analysis-intro">
+          Overview of sector-wise pursuit performance and indicative bid ranges.
+        </p>
+        <div class="table-wrap">
+          <table class="analysis-table">
+            <thead>
+              <tr>
+                <th>Sectors</th>
+                <th>Type of Services</th>
+                <th>Bid Value Range</th>
+                <th>Winning Factors</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>LNG Projects</td>
+                <td>DFR/FEED/OE/PMC</td>
+                <td>US 500K - US 10M</td>
+                <td>10%</td>
+              </tr>
+              <tr>
+                <td>Pipelines Projects</td>
+                <td>DFR/FEED/EPMC/PMC</td>
+                <td>US 40K - US 8.9M</td>
+                <td>35%</td>
+              </tr>
+              <tr>
+                <td>Oil &amp; Gas Field Development / Refinery projects</td>
+                <td>DFR/FEED/DE/PMC</td>
+                <td>US 500K - US 25M</td>
+                <td>25%</td>
+              </tr>
+              <tr>
+                <td>Mineral Metals Projects</td>
+                <td>FEED / PMC / EPMC</td>
+                <td>US 20K - US 4M</td>
+                <td>5%</td>
+              </tr>
+              <tr>
+                <td>Chemical Projects</td>
+                <td>Concept / FEED / EPCM</td>
+                <td>US 200K - US 500K</td>
+                <td>25%</td>
+              </tr>
+              <tr>
+                <td>Engineering Frame Agreements</td>
+                <td>EFA for 3-5 yrs. BG/Cairn/GAIL/ONGC</td>
+                <td>&mdash;</td>
+                <td>15%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Card 2 – EPC Bid Managed
+           - Shown only on Projects page
+           - Semantic HTML with responsive table -->
+      <section class="epc-card" aria-labelledby="epc-title">
+        <h2 id="epc-title">EPC Bid Managed Projects</h2>
+        <!-- Actions: export table -->
+        <div class="epc-actions" aria-label="Table export actions">
+          <button type="button" class="cta" id="export-epc-csv">Download CSV</button>
+          <button type="button" class="cta" id="export-epc-pdf">Download PDF</button>
+        </div>
+        <div class="table-wrap">
+          <table class="epc-table">
+            <thead>
+              <tr>
+                <th>Sr</th>
+                <th>Project</th>
+                <th>Client</th>
+                <th>Scope</th>
+                <th>CV (USD)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>KKNPP 3 &amp; 4 – Basic Engineering for Balance of Plants</td>
+                <td>KKNPP, India</td>
+                <td>Basic</td>
+                <td>250K USD</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>FEED for Utilization of Produced Water System for Power Water Injection at Three Locations</td>
+                <td>Qatar Petroleum</td>
+                <td>FEED</td>
+                <td>800K USD</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>Verification of Communication Tower at Turkmenistan</td>
+                <td>Dragon Oil Turkmenistan</td>
+                <td>DE</td>
+                <td>90K USD</td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>Conversion of AutoCAD Drawing to SPPID and Integration of SPPID to CMMS (LOST)</td>
+                <td>KKNPP, Kudamkulam</td>
+                <td>Design</td>
+                <td>150K USD</td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td>Upgradation of Obsolete Fire Detection Alarm &amp; Suppression System at KNPC Site</td>
+                <td>KNPC, Kuwait</td>
+                <td>EPC</td>
+                <td>250M USD</td>
+              </tr>
+              <tr>
+                <td>6</td>
+                <td>Shaybah NGL Program (4 EPC Packages)</td>
+                <td>Saudi Aramco, KSA</td>
+                <td>EPC</td>
+                <td>2.2B USD</td>
+              </tr>
+              <tr>
+                <td>7</td>
+                <td>Wasit Gas Program (4 EPC Packages)</td>
+                <td>Saudi Aramco, KSA</td>
+                <td>EPC</td>
+                <td>3.0B USD</td>
+              </tr>
+              <tr>
+                <td>8</td>
+                <td>Shah Gas Plant (2 Packages)</td>
+                <td>ADNOC / ConocoPhillips</td>
+                <td>EPC</td>
+                <td>3.9B USD</td>
+              </tr>
+              <tr>
+                <td>9</td>
+                <td>Upper Zakkum Facilities</td>
+                <td>ZADCO</td>
+                <td>EPC</td>
+                <td>1.3B USD</td>
+              </tr>
+              <tr>
+                <td>10</td>
+                <td>FEED for 20” Pipeline between KM &amp; KS</td>
+                <td>Qatar Petroleum</td>
+                <td>FEED</td>
+                <td>180K USD</td>
+              </tr>
+              <tr>
+                <td>11</td>
+                <td>Eastman Chemical Project, Kali</td>
+                <td>Eastman Chemical Inc.</td>
+                <td>Basic + FEED</td>
+                <td>450K USD</td>
+              </tr>
+              <tr>
+                <td>12</td>
+                <td>Prequalification for Paradip Refinery</td>
+                <td>IOCL / Foster Wheeler</td>
+                <td>EPC</td>
+                <td>1.6B USD</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared footer -->
+    <footer>
+      &copy; <span id="year"></span> Swapneel Khanang
+    </footer>
+
+    <!-- Shared script for nav toggle and footer year -->
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
